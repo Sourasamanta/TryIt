@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Primary blues & teals -->
+    <color name="blue_primary">#FF2E688C</color>
+    <color name="teal_primary">#FF04BFAD</color>
+
+    <!-- Accent yellows & oranges -->
+    <color name="yellow_accent">#FFF2B950</color>
+    <color name="orange_accent">#FFF29544</color>
+
+    <!-- Red & dark gray -->
+    <color name="red_accent">#FFBF4539</color>
+    <color name="dark_gray">#FF3B3B3B</color>
+
+    <!-- Common colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Splash screen background -->
+    <color name="splash_background">#FF2E688C</color>
+
+</resources>
